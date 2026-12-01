@@ -1,0 +1,52 @@
+{
+  "name": "n8n-nodes-clearcaption-reddit",
+  "version": "0.1.0",
+  "description": "n8n node: search all of Reddit by keyword without a Reddit account or API key. Posts billed once across queries.",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "reddit",
+    "reddit-search",
+    "reddit-scraper",
+    "social-media",
+    "monitoring",
+    "apify"
+  ],
+  "license": "MIT",
+  "homepage": "https://apify.com/clearcaption/reddit-search",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Andrii2203/n8n-nodes-clearcaption-reddit.git"
+  },
+  "main": "index.js",
+  "files": [
+    "dist",
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/ClearCaptionRedditApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/ClearCaptionReddit/ClearCaptionReddit.node.js"
+    ]
+  },
+  "author": {
+    "name": "ClearCaption",
+    "url": "https://github.com/Andrii2203"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  },
+  "scripts": {
+    "build": "tsc && node -e \"require('fs').cpSync('icons','dist/icons',{recursive:true})\"",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "n8n-workflow": "*",
+    "typescript": "^5.6.0"
+  }
+}
